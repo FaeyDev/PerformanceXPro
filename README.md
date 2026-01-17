@@ -40,8 +40,6 @@ This project is licensed under the **GNU General Public License v3.0**.
 - **Thanks to the Magisk community for their continuous support and development.**
 - **Special thanks to:**
   - **My Team**
-  - **PXT Team**
-  - **Nubb_Professor**
 
 ## ✍️ Author
 **FaeyDev**
